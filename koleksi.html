@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Butterfly Blossom 🦋</a>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#profil">Profil</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#komentar">Form Komentar</a></li>
+                <li class="nav-item"><a class="nav-link" href="order.html">Pemesanan</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="card p-3 mt-5">
+        <h3>Fresh Flower</h3>
+
+        <div id="carouselFresh" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="freshF1.jpeg" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="freshF2.jpeg" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="freshF3.jpeg" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="freshF4.jpeg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="freshF5.jpeg" class="d-block w-100">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselFresh" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselFresh" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+    </div>
+
+    <p>Rp15.000 - Rp450.000</p>
+    </div>
+
+    <div class="card p-3 mt-4">
+        <h3>Wedding Flower</h3>
+
+        <div id="carouselWedding" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="weddingF1.jpeg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="weddingF2.jpeg" class="d-block w-100">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselWedding" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselWedding" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <p>Rp200.000 - Rp500.000</p>
+    </div>
+
+        <div class="card p-3 mt-4">
+        <h3>Graduation Bouquet</h3>
+
+        <div id="carouselGraduation" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="graduation1.jpeg" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="graduation2.jpeg" class="d-block w-100">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselGraduation" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselGraduation" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+    </div>
+    <p>Rp.60.000 - Rp200.000</p>
+    </div>
+
+    <div class="card p-3 mt-4">
+        <h3>Fake / Satin Flower</h3>
+
+        <div id="carouselFake" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="fakeF1.jpeg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="fakeF2.jpeg" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <img src="fakeF3.jpeg" class="d-block w-100">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselFake" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselFake" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <p>Rp70.000 - Rp250.000</p>
+    </div>
+
+    <section id="komentar" class="mt-5">
+        <h2>Form Komentar</h2>
+
+        <input type="text" id="namaKomentar" class="form-control my-2" placeholder="Nama">
+        <textarea id="isiKomentar" class="form-control" placeholder="Tulis komentar"></textarea>
+
+        <button onclick="tambahKomentar()" class="btn btn-custom mt-2">
+            Submit
+        </button>
+
+        <div id="hasilKomentar" class="mt-4"></div>
+    </section>
+</div>
+
+<script>
+function tambahKomentar() {
+    let nama = document.getElementById("namaKomentar").value;
+    let isi = document.getElementById("isiKomentar").value;
+
+    if (nama === "" || isi === "") {
+        alert("Isi komentar dulu ya");
+        return;
+    }
+
+    document.getElementById("hasilKomentar").innerHTML += `
+        <div class="card p-3 mt-3">
+            <h5>${nama}</h5>
+            <p>${isi}</p>
+            <small><b>Admin:</b> Terima kasih sudah berkomentar 💐</small>
+        </div>
+    `;
+
+    document.getElementById("namaKomentar").value = "";
+    document.getElementById("isiKomentar").value = "";
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
